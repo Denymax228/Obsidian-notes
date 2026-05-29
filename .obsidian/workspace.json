@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "b31461eaec611f5f",
+    "type": "split",
+    "children": [
+      {
+        "id": "15ddc64e66b00062",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a3b1942baba2aa1d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "рис/1. Типы связей между классами..md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1. Типы связей между классами."
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a5d8e640459e6558",
+    "type": "split",
+    "children": [
+      {
+        "id": "863b01bc7188ac79",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "769b70f1e4aeac5d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "fbe3c551a26590fb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "композиция",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "fbcd3e32c137a884",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "224c87f5e86e3317",
+    "type": "split",
+    "children": [
+      {
+        "id": "9bedd12e87037fd5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b970eeafb57def90",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "рис/1. Типы связей между классами..md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для 1. Типы связей между классами."
+            }
+          },
+          {
+            "id": "ac8e293d89bb70be",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "рис/1. Типы связей между классами..md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из 1. Типы связей между классами."
+            }
+          },
+          {
+            "id": "b888362544e9717f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "ed6698a37dd64e9b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "bbc7448b43039b37",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "рис/1. Типы связей между классами..md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура 1. Типы связей между классами."
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "a3b1942baba2aa1d",
+  "lastOpenFiles": [
+    "рис/1. Типы связей между классами..md",
+    "рис/задачи.zip",
+    "рис/задачи/14 Задача  Контекст @Dependent (Зависимый — по умолчанию).md",
+    "рис/задачи/13 Задача  Контекст @ApplicationScoped (Приложение).md",
+    "рис/задачи/12 Задача  Контекст @SessionScoped (Сессия).md",
+    "рис/задачи/11 Задача Контекст @RequestScoped (Запрос).md",
+    "рис/задачи/10. Задача Компонент Stateless и управление транзакциями.md",
+    "рис/задачи/9. Задача «Реализуйте простейшее приложение на платформе Jakarta EE (Java EE), демонстрирующее взаимодействие компонентов.md",
+    "рис/задачи/8. Задача gRPC и Protocol Buffers.md",
+    "рис/задачи/7. Задача REST vs SOAP.md",
+    "рис/задачи/6. Задача Цепочка операций с JNDI.md",
+    "рис/задачи/5. Задача RMI-клиент для сложения чисел.md",
+    "рис/задачи/4. Задача простейший RMI-сервер.md",
+    "рис/задачи/3. Задача CI CD с Jenkins Pipeline.md",
+    "рис/задачи/2. Задача XML и XSD.md",
+    "рис/задачи/1. Задача связанность классов ассоциация, агрегация, композиция.md",
+    "рис/задачи",
+    "рис/55. Интеграция Spring Boot с JPA и Hibernate, миграции схемы.md",
+    "рис/54. Управление транзакциями в Spring.md",
+    "рис/53. Сущности JPA, репозитории Spring Data JPA и derived queries.md",
+    "рис/52. Spring Data JPA.md",
+    "рис/51. Структура проекта Spring Boot и процесс запуска.md",
+    "рис/50. Spring Boot.md",
+    "рис/49. Событийная модель, перехватчики и декораторы в Spring.md",
+    "рис/48. Квалификаторы, продюсеры, стереотипные аннотации и разрешение неоднозначностей в Spring.md",
+    "рис/47. Spring Framework IoC, DI, конфигурирование, жизненный цикл бина.md",
+    "рис/46. MicroProfile JWT конфигурация, JWKS и защита REST API.md",
+    "рис/45. Архитектура Jakarta Security и декларативная безопасность.md",
+    "рис"
+  ]
+}
