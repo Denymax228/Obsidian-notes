@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "рис/1. Типы связей между классами..md",
+                "file": "рис/Без названия.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. Типы связей между классами."
+              "title": "Без названия"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "рис/1. Типы связей между классами..md",
+                "file": "рис/Без названия.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Обратные ссылки для 1. Типы связей между классами."
+              "title": "Обратные ссылки для Без названия"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "рис/1. Типы связей между классами..md",
+                "file": "рис/Без названия.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Исходящие ссылки из 1. Типы связей между классами."
+              "title": "Исходящие ссылки из Без названия"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "рис/1. Типы связей между классами..md",
+                "file": "рис/Без названия.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Структура 1. Типы связей между классами."
+              "title": "Структура Без названия"
             }
           }
         ]
@@ -180,12 +180,15 @@
       "daily-notes:Сегодняшняя заметка": false,
       "templates:Вставить шаблон": false,
       "command-palette:Открыть палитру команд": false,
-      "bases:Создать новую базу": false
+      "bases:Создать новую базу": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "a3b1942baba2aa1d",
   "lastOpenFiles": [
     "рис/1. Типы связей между классами..md",
+    "рис/Без названия.md",
+    "README.md",
     "рис/задачи.zip",
     "рис/задачи/14 Задача  Контекст @Dependent (Зависимый — по умолчанию).md",
     "рис/задачи/13 Задача  Контекст @ApplicationScoped (Приложение).md",
@@ -211,8 +214,6 @@
     "рис/49. Событийная модель, перехватчики и декораторы в Spring.md",
     "рис/48. Квалификаторы, продюсеры, стереотипные аннотации и разрешение неоднозначностей в Spring.md",
     "рис/47. Spring Framework IoC, DI, конфигурирование, жизненный цикл бина.md",
-    "рис/46. MicroProfile JWT конфигурация, JWKS и защита REST API.md",
-    "рис/45. Архитектура Jakarta Security и декларативная безопасность.md",
     "рис"
   ]
 }
