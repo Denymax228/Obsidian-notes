@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "lab2_variant7_prompt (1).md",
+                "file": "lab2_variant7_prompt_no_cover.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "lab2_variant7_prompt (1)"
+              "title": "lab2_variant7_prompt_no_cover"
             }
           }
         ]
@@ -186,10 +186,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "769b70f1e4aeac5d",
+  "active": "a3b1942baba2aa1d",
   "lastOpenFiles": [
-    "tehnologicheskiy_process_sborki_elektronnyh_chasov.md",
     "lab2_variant7_prompt (1).md",
+    "lab2_variant7_prompt_no_cover.md",
+    "tehnologicheskiy_process_sborki_elektronnyh_chasov.md",
     "рис/2. Язык XML, назначение, синтаксис, особенности использования.md",
     "рис/1. Типы связей между классами..md",
     "рис/Без названия.md",
@@ -215,7 +216,6 @@
     "рис/53. Сущности JPA, репозитории Spring Data JPA и derived queries.md",
     "рис/52. Spring Data JPA.md",
     "рис/51. Структура проекта Spring Boot и процесс запуска.md",
-    "рис/50. Spring Boot.md",
     "рис"
   ]
 }
