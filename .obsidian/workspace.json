@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "lab2_variant7_prompt_no_cover.md",
+                "file": "tehnologicheskiy_process_sborki_elektronnyh_chasov.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "lab2_variant7_prompt_no_cover"
+              "title": "tehnologicheskiy_process_sborki_elektronnyh_chasov"
             }
           }
         ]
@@ -188,8 +188,8 @@
   },
   "active": "a3b1942baba2aa1d",
   "lastOpenFiles": [
-    "lab2_variant7_prompt (1).md",
     "lab2_variant7_prompt_no_cover.md",
+    "lab2_variant7_prompt (1).md",
     "tehnologicheskiy_process_sborki_elektronnyh_chasov.md",
     "рис/2. Язык XML, назначение, синтаксис, особенности использования.md",
     "рис/1. Типы связей между классами..md",
