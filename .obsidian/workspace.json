@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Без названия.md",
+                "file": "lab15_robot_service_corrected.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Без названия"
+              "title": "lab15_robot_service_corrected"
             }
           }
         ]
@@ -190,6 +190,7 @@
   "lastOpenFiles": [
     "tehnologicheskiy_process_sborki_elektronnyh_chasov (2).md",
     "Без названия.md",
+    "lab15_robot_service_corrected.md",
     "tehnologicheskiy_process_sborki_elektronnyh_chasov (1).md",
     "tehnologicheskiy_process_sborki_elektronnyh_chasov.md",
     "lab2_variant7_prompt_no_cover.md",
@@ -215,7 +216,6 @@
     "рис/задачи/1. Задача связанность классов ассоциация, агрегация, композиция.md",
     "рис/задачи",
     "рис/55. Интеграция Spring Boot с JPA и Hibernate, миграции схемы.md",
-    "рис/54. Управление транзакциями в Spring.md",
     "рис"
   ]
 }
