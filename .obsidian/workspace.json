@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "lab15_robot_service_corrected.md",
+                "file": "kursach_docx_scaffold_8af89d04.plan.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "lab15_robot_service_corrected"
+              "title": "kursach_docx_scaffold_8af89d04.plan"
             }
           }
         ]
@@ -188,9 +188,10 @@
   },
   "active": "a3b1942baba2aa1d",
   "lastOpenFiles": [
+    "lab15_robot_service_corrected.md",
+    "kursach_docx_scaffold_8af89d04.plan.md",
     "tehnologicheskiy_process_sborki_elektronnyh_chasov (2).md",
     "Без названия.md",
-    "lab15_robot_service_corrected.md",
     "tehnologicheskiy_process_sborki_elektronnyh_chasov (1).md",
     "tehnologicheskiy_process_sborki_elektronnyh_chasov.md",
     "lab2_variant7_prompt_no_cover.md",
@@ -215,7 +216,6 @@
     "рис/задачи/2. Задача XML и XSD.md",
     "рис/задачи/1. Задача связанность классов ассоциация, агрегация, композиция.md",
     "рис/задачи",
-    "рис/55. Интеграция Spring Boot с JPA и Hibernate, миграции схемы.md",
     "рис"
   ]
 }
