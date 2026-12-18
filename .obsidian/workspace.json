@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "kursach_docx_scaffold_8af89d04.plan.md",
+                "file": "Кохонович/prompt_innovation_project.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "kursach_docx_scaffold_8af89d04.plan"
+              "title": "prompt_innovation_project"
             }
           }
         ]
@@ -186,11 +186,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "769b70f1e4aeac5d",
+  "active": "a3b1942baba2aa1d",
   "lastOpenFiles": [
-    "Без названия",
-    "Без названия.md",
+    "Кохонович/innovation_project_prompt.md",
+    "Кохонович/prompt_innovation_project.md",
     "kursach_docx_scaffold_8af89d04.plan.md",
+    "Кохонович",
+    "Без названия.md",
     "lab15_robot_service_corrected.md",
     "tehnologicheskiy_process_sborki_elektronnyh_chasov (2).md",
     "tehnologicheskiy_process_sborki_elektronnyh_chasov (1).md",
@@ -214,7 +216,6 @@
     "рис/задачи/5. Задача RMI-клиент для сложения чисел.md",
     "рис/задачи/4. Задача простейший RMI-сервер.md",
     "рис/задачи/3. Задача CI CD с Jenkins Pipeline.md",
-    "рис/задачи/2. Задача XML и XSD.md",
     "рис/задачи",
     "рис"
   ]
