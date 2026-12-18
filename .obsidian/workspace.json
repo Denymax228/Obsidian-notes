@@ -186,8 +186,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a3b1942baba2aa1d",
+  "active": "769b70f1e4aeac5d",
   "lastOpenFiles": [
+    "Без названия",
     "Без названия.md",
     "kursach_docx_scaffold_8af89d04.plan.md",
     "lab15_robot_service_corrected.md",
@@ -214,7 +215,6 @@
     "рис/задачи/4. Задача простейший RMI-сервер.md",
     "рис/задачи/3. Задача CI CD с Jenkins Pipeline.md",
     "рис/задачи/2. Задача XML и XSD.md",
-    "рис/задачи/1. Задача связанность классов ассоциация, агрегация, композиция.md",
     "рис/задачи",
     "рис"
   ]
