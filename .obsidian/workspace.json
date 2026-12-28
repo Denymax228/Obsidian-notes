@@ -36,8 +36,7 @@
               "title": "примечания к выпуску 1.16.2"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -202,7 +201,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2b6c5dffb4e371dc",
+  "active": "a3b1942baba2aa1d",
   "lastOpenFiles": [
     "Кохонович/prompt_cursor_written_work_presentation_updated.md",
     "Кохонович/prompt_innovation_project.md",
